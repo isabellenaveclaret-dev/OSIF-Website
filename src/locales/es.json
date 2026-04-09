@@ -1,0 +1,82 @@
+{
+  "nav": {
+    "events": "Eventos",
+    "musicians": "Nuestros músicos",
+    "sponsors": "Patrocinadores",
+    "join": "Únete a nosotros",
+    "contact": "Contacto",
+    "admin": "Administración"
+  },
+  "home": {
+    "title": "Orquesta Sinfónica del Instituto Francés de Barcelona",
+    "subtitle": "Somos una orquesta amateur donde generaciones y culturas se encuentran en una misma melodía. Síguenos para conocernos y si eres músico, únete! 🎻",
+    "our_orchestra": "Nuestra Orquesta"
+  },
+  "footer": {
+    "title": "OSIF Barcelona",
+    "subtitle": "Orquesta Sinfónica del Instituto Francés de Barcelona.",
+    "tagline": "Donde generaciones y culturas se encuentran en una misma melodía.",
+    "instagram": "Instagram",
+    "contact": "Contacto"
+  },
+  "contact": {
+    "title": "Contacto",
+    "subtitle": "¿Tienes preguntas? ¿Quieres unirte? Contáctanos usando el formulario a continuación.",
+    "name": "Nombre",
+    "email": "Email",
+    "message": "Mensaje",
+    "send": "Enviar Mensaje",
+    "sending": "Enviando...",
+    "success_mock": "¡Gracias! Tu mensaje ha sido enviado (Modo de prueba).",
+    "success": "¡Gracias! Tu mensaje ha sido enviado exitosamente.",
+    "error": "Hubo un error al enviar tu mensaje. Por favor intenta de nuevo."
+  },
+  "events": {
+    "title": "Conciertos",
+    "upcoming": "Próximos Eventos",
+    "past": "Eventos Pasados",
+    "no_upcoming": "No hay eventos programados por ahora.",
+    "no_past": "No hay eventos pasados."
+  },
+  "musicians": {
+    "title": "Nuestros Músicos"
+  },
+  "recruitment": {
+    "title": "Buscamos Músicos",
+    "subtitle": "¿Eres un músico buscando unirse a una orquesta amateur internacional en Barcelona? ¡Estamos reclutando!",
+    "open_positions": "Plazas Abiertas",
+    "position": "plaza",
+    "positions": "plazas",
+    "no_positions": "No hay plazas abiertas en este momento, pero contáctenos si está interesado.",
+    "apply": "Aplicar Ahora"
+  },
+  "sponsors": {
+    "title": "Nuestros Patrocinadores",
+    "visit_web": "Visitar Web"
+  },
+  "admin": {
+    "login_title": "Acceso de Administración",
+    "email": "Email",
+    "password": "Contraseña",
+    "enter": "Entrar",
+    "error_creds": "Email o contraseña incorrectos",
+    "error_general": "Error al intentar iniciar sesión",
+    "dashboard_title": "Panel de Administración",
+    "logout": "Cerrar Sesión",
+    "tabs": {
+      "musicians": "Músicos",
+      "events": "Eventos",
+      "recruitment": "Reclutamiento",
+      "sponsors": "Patrocinadores",
+      "banners": "Banners",
+      "admins": "Administradores"
+    },
+    "add_sponsor": "+ Añadir Nuevo Patrocinador",
+    "add_banner": "+ Añadir Nuevo Banner",
+    "add_admin": "+ Añadir Administrador",
+    "add_musician": "+ Añadir Músico",
+    "add_event": "+ Añadir Evento",
+    "add_recruitment": "+ Añadir Plaza",
+    "no_data": "No hay datos disponibles"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "nav": {
+    "events": "Events",
+    "musicians": "Our musicians",
+    "sponsors": "Sponsors",
+    "join": "Join Us",
+    "contact": "Contact",
+    "admin": "Admin"
+  },
+  "home": {
+    "title": "Orquesta Sinfónica del Instituto Francés de Barcelona",
+    "subtitle": "We are an amateur orchestra where generations and cultures meet in the same melody. Follow us to get to know us and if you are a musician, join! 🎻",
+    "our_orchestra": "Our Orchestra"
+  },
+  "footer": {
+    "title": "OSIF Barcelona",
+    "subtitle": "Orquesta Sinfónica del Instituto Francés de Barcelona.",
+    "tagline": "Where generations and cultures meet in the same melody.",
+    "instagram": "Instagram",
+    "contact": "Contact"
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "Have questions? Want to join? Reach out to us using the form below.",
+    "name": "Name",
+    "email": "Email",
+    "message": "Message",
+    "send": "Send Message",
+    "sending": "Sending...",
+    "success_mock": "Thank you! Your message has been sent (Mock Mode).",
+    "success": "Thank you! Your message has been sent successfully.",
+    "error": "There was an error sending your message. Please try again."
+  },
+  "events": {
+    "title": "Concerts",
+    "upcoming": "Upcoming Events",
+    "past": "Past Events",
+    "no_upcoming": "No upcoming events scheduled.",
+    "no_past": "No past events."
+  },
+  "musicians": {
+    "title": "Our Musicians"
+  },
+  "recruitment": {
+    "title": "We're Hiring",
+    "subtitle": "Are you a musician looking to join an international amateur orchestra in Barcelona? We're recruiting!",
+    "open_positions": "Open Positions",
+    "position": "position",
+    "positions": "positions",
+    "no_positions": "No open positions at the moment, but contact us if you're interested.",
+    "apply": "Apply Now"
+  },
+  "sponsors": {
+    "title": "Our Sponsors",
+    "visit_web": "Visit Website"
+  },
+  "admin": {
+    "login_title": "Admin Login",
+    "email": "Email",
+    "password": "Password",
+    "enter": "Login",
+    "error_creds": "Incorrect email or password",
+    "error_general": "Error attempting to log in",
+    "dashboard_title": "Admin Dashboard",
+    "logout": "Log Out",
+    "tabs": {
+      "musicians": "Musicians",
+      "events": "Events",
+      "recruitment": "Recruitment",
+      "sponsors": "Sponsors",
+      "banners": "Banners",
+      "admins": "Administrators"
+    },
+    "add_sponsor": "+ Add New Sponsor",
+    "add_banner": "+ Add New Banner",
+    "add_admin": "+ Add Administrator",
+    "add_musician": "+ Add Musician",
+    "add_event": "+ Add Event",
+    "add_recruitment": "+ Add Position",
+    "no_data": "No data available"
+  }
+}

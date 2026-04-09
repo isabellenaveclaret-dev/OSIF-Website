@@ -1,0 +1,82 @@
+{
+  "nav": {
+    "events": "Esdeveniments",
+    "musicians": "Els nostres músics",
+    "sponsors": "Patrocinadors",
+    "join": "Uneix-te a nosaltres",
+    "contact": "Contacte",
+    "admin": "Administració"
+  },
+  "home": {
+    "title": "Orquesta Sinfónica del Instituto Francés de Barcelona",
+    "subtitle": "Som una orquestra amateur on generacions i cultures es troben en una mateixa melodia. Segueix-nos per conèixe'ns i si ets músic, uneix-te! 🎻",
+    "our_orchestra": "La Nostra Orquestra"
+  },
+  "footer": {
+    "title": "OSIF Barcelona",
+    "subtitle": "Orquesta Sinfónica del Instituto Francés de Barcelona.",
+    "tagline": "On generacions i cultures es troben en una mateixa melodia.",
+    "instagram": "Instagram",
+    "contact": "Contacte"
+  },
+  "contact": {
+    "title": "Contacte",
+    "subtitle": "Tens preguntes? Vols unir-te? Contacta'ns fent servir el formulari de sota.",
+    "name": "Nom",
+    "email": "Correu electrònic",
+    "message": "Missatge",
+    "send": "Enviar Missatge",
+    "sending": "Enviant...",
+    "success_mock": "Gràcies! El teu missatge s'ha enviat (Mode de prova).",
+    "success": "Gràcies! El teu missatge s'ha enviat correctament.",
+    "error": "S'ha produït un error en enviar el teu missatge. Si us plau, torna-ho a provar."
+  },
+  "events": {
+    "title": "Concerts",
+    "upcoming": "Pròxims Esdeveniments",
+    "past": "Esdeveniments Passats",
+    "no_upcoming": "No hi ha esdeveniments programats per ara.",
+    "no_past": "No hi ha esdeveniments passats."
+  },
+  "musicians": {
+    "title": "Els nostres Músics"
+  },
+  "recruitment": {
+    "title": "Busquem Músics",
+    "subtitle": "Ets un músic que busca unir-se a una orquestra amateur internacional a Barcelona? Estem reclutant!",
+    "open_positions": "Places Obertes",
+    "position": "plaça",
+    "positions": "places",
+    "no_positions": "No hi ha places obertes en aquest moment, però contacta'ns si hi estàs interessat.",
+    "apply": "Aplicar Ara"
+  },
+  "sponsors": {
+    "title": "Els Nostres Patrocinadors",
+    "visit_web": "Visitar Lloc Web"
+  },
+  "admin": {
+    "login_title": "Accés d'Administració",
+    "email": "Email",
+    "password": "Contrasenya",
+    "enter": "Entrar",
+    "error_creds": "Correu o contrasenya incorrectes",
+    "error_general": "Error en intentar iniciar sessió",
+    "dashboard_title": "Panell d'Administració",
+    "logout": "Tancar Sessió",
+    "tabs": {
+      "musicians": "Músics",
+      "events": "Esdeveniments",
+      "recruitment": "Reclutament",
+      "sponsors": "Patrocinadors",
+      "banners": "Banners",
+      "admins": "Administradors"
+    },
+    "add_sponsor": "+ Afegir Nou Patrocinador",
+    "add_banner": "+ Afegir Nou Banner",
+    "add_admin": "+ Afegir Administrador",
+    "add_musician": "+ Afegir Músic",
+    "add_event": "+ Afegir Esdeveniment",
+    "add_recruitment": "+ Afegir Plaça",
+    "no_data": "No hi ha dades disponibles"
+  }
+}

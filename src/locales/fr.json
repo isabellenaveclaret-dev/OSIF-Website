@@ -1,0 +1,82 @@
+{
+  "nav": {
+    "events": "Événements",
+    "musicians": "Nos musiciens",
+    "sponsors": "Sponsors",
+    "join": "Rejoignez-nous",
+    "contact": "Contact",
+    "admin": "Administration"
+  },
+  "home": {
+    "title": "Orquesta Sinfónica del Instituto Francés de Barcelona",
+    "subtitle": "Nous sommes un orchestre amateur où les générations et les cultures se rencontrent dans une même mélodie. Suivez-nous et si vous êtes musicien, rejoignez-nous ! 🎻",
+    "our_orchestra": "Notre Orchestre"
+  },
+  "footer": {
+    "title": "OSIF Barcelona",
+    "subtitle": "Orquesta Sinfónica del Instituto Francés de Barcelona.",
+    "tagline": "Où les générations et les cultures se rencontrent dans une même mélodie.",
+    "instagram": "Instagram",
+    "contact": "Contact"
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Vous avez des questions ? Vous voulez nous rejoindre ? Contactez-nous via le formulaire ci-dessous.",
+    "name": "Nom",
+    "email": "Email",
+    "message": "Message",
+    "send": "Envoyer le message",
+    "sending": "Envoi en cours...",
+    "success_mock": "Merci ! Votre message a été envoyé (Mode Test).",
+    "success": "Merci ! Votre message a été envoyé avec succès.",
+    "error": "Une erreur est survenue lors de l'envoi de votre message. Veuillez réessayer."
+  },
+  "events": {
+    "title": "Concerts",
+    "upcoming": "Événements à venir",
+    "past": "Événements passés",
+    "no_upcoming": "Aucun événement prévu pour le moment.",
+    "no_past": "Aucun événement passé."
+  },
+  "musicians": {
+    "title": "Nos Musiciens"
+  },
+  "recruitment": {
+    "title": "Nous recrutons",
+    "subtitle": "Vous êtes un musicien cherchant à rejoindre un orchestre amateur international à Barcelone ? Nous recrutons !",
+    "open_positions": "Postes vacants",
+    "position": "poste",
+    "positions": "postes",
+    "no_positions": "Aucun poste vacant pour le moment, mais contactez-nous si vous êtes intéressé.",
+    "apply": "Postuler maintenant"
+  },
+  "sponsors": {
+    "title": "Nos Sponsors",
+    "visit_web": "Visiter le site"
+  },
+  "admin": {
+    "login_title": "Connexion Admin",
+    "email": "Email",
+    "password": "Mot de passe",
+    "enter": "Entrer",
+    "error_creds": "Email ou mot de passe incorrect",
+    "error_general": "Erreur lors de la connexion",
+    "dashboard_title": "Tableau de bord Admin",
+    "logout": "Se déconnecter",
+    "tabs": {
+      "musicians": "Musiciens",
+      "events": "Événements",
+      "recruitment": "Recrutement",
+      "sponsors": "Sponsors",
+      "banners": "Bannières",
+      "admins": "Administrateurs"
+    },
+    "add_sponsor": "+ Ajouter un Sponsor",
+    "add_banner": "+ Ajouter une Bannière",
+    "add_admin": "+ Ajouter un Administrateur",
+    "add_musician": "+ Ajouter un Musicien",
+    "add_event": "+ Ajouter un Événement",
+    "add_recruitment": "+ Ajouter un Poste",
+    "no_data": "Aucune donnée disponible"
+  }
+}
